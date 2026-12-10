@@ -24,7 +24,7 @@ The following command line arguments are provided by kubeskoop cli.
 | `--aliyun-access-key-id string`          | Aliyun access key.                                                                                                   |
 | `--aliyun-access-key-secret string`      | Aliyun access secret.                                                                                                |
 | `--aliyun-security-token string`         | Aliyun security token (optional).                                                                                    |
-| `--collector-image string`               | Image used for collector. (default `kubeskoop/kubeskoop:<version>`)                                                  |
+| `--collector-image string`               | Image used for collector. (default `ghcr.io/alibaba/kubeskoop/agent:v1.0.0`)                                                  |
 | `--collector-namespace string`           | Namespace where collector pods in. (default `skoop`)                                                                 |
 | `--collector-pod-wait-interval duration` | Collector pod running check interval. (default 2s)                                                                   |
 | `--collector-pod-wait-timeout duration`  | Collector pod running check timeout. (default 2m0s)                                                                  |

@@ -17,10 +17,10 @@ You can also install locally if you need to debug the Helm Chart.
 
 ```shell
 # Clone KubeSkoop to local disk.
-git clone https://github.com/alibaba/kubeskoop.git
+git clone https://github.com/kubeskoop/kubeskoop.github.io.git
 
 # Install the helm chart locally.
-helm install -n kubeskoop --create-namespace kubeskoop-exporter ./kubeskoop/deploy/kubeskoop-exporter-0.2.0.tgz --debug
+helm install -n kubeskoop --create-namespace kubeskoop-exporter ./kubeskoop.github.io/charts/kubeskoop-exporter --debug
 ```
 
 KubeSkoop exporter are deployed in DaemonSet. You can check the running status via:
@@ -44,11 +44,11 @@ curl {{kubeskoop-exporter的pod ip}}:9102/status |jq .
 | debugmode                     | Enable `debugmode` for kubeskoop-exporter, with debug interface, debug log level and pprof support. | `false`                                         |
 | appName                       | Pod `app` label.                                             | `kubeskoop-exporter`                            |
 | runtimeEndpoint               | CRI runtime endpoint socket, you can use  `crictl info | awk -F":" '/containerdEndpoint/ {print $2'` to obtain it. | `/run/containerd/containerd.sock`               |
-| image.repository              | Image repository for KubeSkoop exporter container.           | `kubeskoop/kubeskoop`                           |
+| image.repository              | Image repository for KubeSkoop exporter container.           | `ghcr.io/alibaba/kubeskoop/kubeskoop`                           |
 | image.tag                     | Image tag for KubeSkoop exporter container.                  | `latest`                                        |
 | image.imagePullPolicy         | `imagePullPolicy` for KubeSkoop exporter container.          | `Always`                                        |
 | initContainer.enabled         | Enable `btfhack` as initContainer to automate discover btf file when kernel does not carry btf information itself. | `true`                                          |
-| initContainer.repository      | Image repository for `btfhack` container.                    | `registry.cn-hangzhou.aliyuncs.com/acs/btfhack` |
+| initContainer.repository      | Image repository for `btfhack` container.                    | `ghcr.io/alibaba/kubeskoop/btfhack` |
 | initContainer.tag             | Image tag for `btfhack` container.                           | `latest`                                        |
 | initContainer.imagePullPolicy | `imagePullPolicy` for `btfhack` container.                   | `Always`                                        |
 | config.enableEventServer      | Enable the event server and loki.                            | `false`                                         |

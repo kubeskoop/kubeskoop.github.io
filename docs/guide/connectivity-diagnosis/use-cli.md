@@ -47,7 +47,7 @@ The server is started on `127.0.0.1:8080` by default, you can also specify the a
 If you are running diagnostics in Docker container or on a remote server, you may need to set `--http-address` to `0.0.0.0:8080` for remote address access. Take Docker as an example:
 
 ```shell
-docker run -p 8080:8080 -v ~/.kube:/root/.kube kubeskoop/kubeskoop:latest skoop -s 172.18.0.4 -d 10.96.0.10 -p 80 --http --http-address=0.0.0.0:8080
+docker run -p 8080:8080 -v ~/.kube:/root/.kube ghcr.io/alibaba/kubeskoop/controller:latest skoop -s 172.18.0.4 -d 10.96.0.10 -p 80 --http --http-address=0.0.0.0:8080
 ```
 
 :::

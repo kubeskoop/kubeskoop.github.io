@@ -50,7 +50,7 @@ spec:
         - containerPort: 80
       # add KubeSkoop sidecar container
       - name: exporter
-        image: kubeskoop/agent:latest
+        image: ghcr.io/alibaba/kubeskoop/agent:latest
         imagePullPolicy: Always
         command:
           - /bin/inspector

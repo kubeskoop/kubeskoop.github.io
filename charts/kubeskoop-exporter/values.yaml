@@ -4,14 +4,14 @@ runtimeEndpoint: /run/containerd/containerd.sock
 appName: kubeskoop-exporter
 
 image:
-  repository: kubeskoop/kubeskoop
+  repository: ghcr.io/alibaba/kubeskoop/kubeskoop
   # Overrides the image tag whose default is the chart appVersion.
   tag: latest
   imagePullPolicy: Always
 
 initContainer:
   enabled: true
-  repository: registry.cn-hangzhou.aliyuncs.com/acs/btfhack
+  repository: ghcr.io/alibaba/kubeskoop/btfhack
   tag: latest
   imagePullPolicy: Always
 

@@ -24,7 +24,7 @@ sidebar_position: 99
 | `--aliyun-access-key-id string`          | 阿里云access key                                                                     |
 | `--aliyun-access-key-secret string`      | 阿里云access secret                                                                  |
 | `--aliyun-security-token string`         | 阿里云security token（可选）                                                             |
-| `--collector-image string`               | collector所使用的镜像地址（默认`registry.cn-hangzhou.aliyuncs.com/kubeskoop/kubeskoop:<版本>`） |
+| `--collector-image string`               | collector所使用的镜像地址（默认`ghcr.io/alibaba/kubeskoop/agent:v1.0.0`） |
 | `--collector-namespace string`           | collector pod所在命名空间 （默认`skoop`）                                                   |
 | `--collector-pod-wait-interval duration` | collector pod运行检测时间间隔（默认2s）                                                       |
 | `--collector-pod-wait-timeout duration`  | collector pod运行检测超时时间（默认2m0s）                                                     |

@@ -24,7 +24,7 @@ go install github.com/alibaba/kubeskoop/cmd/skoop@main
 你也可以使用Docker镜像，直接运行`skoop`诊断程序。
 
 ```shell
-docker run --rm -it kubeskoop/kubeskoop:latest skoop --help
+docker run --rm -it ghcr.io/alibaba/kubeskoop/controller:latest skoop --help
 ```
 
 ## 发起诊断
@@ -66,7 +66,7 @@ I0118 11:43:23.383446    6280 web.go:97] HTTP server listening on http://127.0.0
 若您在Docker或远程服务器上运行诊断，您可能需要将`--http-address`设置为`0.0.0.0:8080`以便远程地址访问。以Docker为例：
 
 ```shell
-docker run -p 8080:8080 -v ~/.kube:/root/.kube kubeskoop/kubeskoop:latest skoop -s 172.18.0.4 -d 10.96.0.10 -p 80 --http --http-address=0.0.0.0:8080
+docker run -p 8080:8080 -v ~/.kube:/root/.kube ghcr.io/alibaba/kubeskoop/controller:latest skoop -s 172.18.0.4 -d 10.96.0.10 -p 80 --http --http-address=0.0.0.0:8080
 ```
 
 :::
